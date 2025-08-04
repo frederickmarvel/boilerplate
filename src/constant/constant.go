@@ -1,0 +1,132 @@
+package constant
+
+const (
+	STATUS_SERVICE = "00"
+	SUCCESS        = "SSSSSS"
+	FAILED         = "FFFFFF"
+	ARGXXX         = "ARGXXX"
+	DNFXXX         = "DNFXXX"
+	CNGRPC         = "CNGRPC"
+	COSMJE         = "COSMJE"
+	NOTAJE         = "NOTAJE"
+	REGRPC         = "REGRPC"
+	THROTLING      = "THROTT"
+	INACTSVC       = "INACTVSVC"
+)
+
+const (
+	SID             = "SID"
+	REST_PORT       = "REST_PORT"
+	INSIDER_PORT    = "INSIDER_PORT"
+	NEBULA_PORT     = "NEBULA_PORT"
+	JOB_PORT        = "JOB_PORT"
+	GRPC_PORT       = "GRPC_PORT"
+	MANAGER_HOST    = "MANAGER_HOST"
+	MANAGER_PORT    = "MANAGER_PORT"
+	DELEGATE_ID     = "DELEGATE_ID"
+	DELEGATE_KEY    = "DELEGATE_KEY"
+	CLOG_ID         = "CLOG_ID"
+	CLOG_KEY        = "CLOG_KEY"
+	AES_KEY         = "AES_KEY"
+	HMAC_KEY        = "HMAC_KEY"
+	DISCORD_TOKEN   = "DISCORD_TOKEN"
+	MASTER_PASS     = "MASTER_PASS"
+	POOL_HOST       = "POOL_HOST"
+	POOL_PORT       = "POOL_PORT"
+	POOL_CLIENT_ID  = "POOL_CLIENT_ID"
+	POOL_CLIENT_KEY = "POOL_CLIENT_KEY"
+)
+
+const (
+	ClogEventInfo                = "CLOG_EVENT_INFO"
+	ClogEventError               = "CLOG_EVENT_ERROR"
+	ClogEventWarning             = "CLOG_EVENT_WARNING"
+	ClogEventAping               = "CLOG_EVENT_APING"
+	ClogEventHFCheck             = "pluto-hf-check"
+	ClogEventHFCritical          = "pluto-hf-critical"
+	ClogEventLeverageLiquidating = "pluto-leverage-liquidating"
+	ClogEventLeverageSaving      = "pluto-leverage-saving"
+)
+
+const (
+	TLS_VALUE            = "earn_tls"
+	CA_CERT              = "CA_CERT"
+	CLIENT_CERT          = "CLIENT_CERT"
+	CLIENT_KEY           = "CLIENT_KEY"
+	REDIS_HOST           = "REDIS_HOST"
+	REDIS_PORT           = "REDIS_PORT"
+	REDIS_USER           = "REDIS_USER"
+	REDIS_PASS           = "REDIS_PASS"
+	REDIS_DB             = "REDIS_DB"
+	GCLOUD_PROJECT_ID    = "GCLOUD_PROJECT_ID"
+	GCLOUD_JSON_PATH     = "GCLOUD_JSON_PATH"
+	GCLOUD_PUBSUB_PREFIX = "GCLOUD_PUBSUB_PREFIX"
+	NSQ_HOST             = "NSQ_HOST"
+	NSQ_PORT             = "NSQ_PORT"
+	NSQ_LK_HOST          = "NSQ_LK_HOST"
+	NSQ_LK_PORT          = "NSQ_LK_PORT"
+	JUPITER_HOST         = "JUPITER_HOST"
+	HELIUS_KEY           = "HELIUS_KEY"
+	NOBIPRICE_URL        = "NOBIPRICE_URL"
+	NOBIPRICE_CLIENT_ID  = "NOBIPRICE_CLIENT_ID"
+	NOBIPRICE_CLIENT_KEY = "NOBIPRICE_CLIENT_KEY"
+	NOZOMI_ENABLED       = "NOZOMI_ENABLED"
+	NOZOMI_URL           = "NOZOMI_URL"
+	NOZOMI_ADDRESS       = "NOZOMI_ADDRESS"
+	NOZOMI_TIP_AMOUNT    = "NOZOMI_TIP_AMOUNT"
+
+	BROADCASTER_HOST   = "BROADCASTER_HOST"
+	BROADCASTER_NOZOMI = "BROADCASTER_NOZOMI"
+)
+
+const (
+	SOL_RPC_URL = "SOL_RPC_URL"
+	SOL_WS_URL  = "SOL_WS_URL"
+)
+
+const (
+	PLUTO_ENV               = "PLUTO_ENV"
+	PLUTO_ACCOUNTS_JSON     = "PLUTO_ACCOUNTS_JSON"
+	PLUTO_ACCOUNTS_JSON_URL = "PLUTO_ACCOUNTS_JSON_URL"
+	PLUTO_CU_PRICE          = "PLUTO_CU_PRICE"
+	PLUTO_KEEPER_ADDRESS    = "PLUTO_KEEPER_ADDRESS"
+	PLUTO_KEEPER_CODE       = "PLUTO_KEEPER_CODE"
+	PLUTO_KEEPER_VAULT_ID   = "PLUTO_KEEPER_VAULT_ID"
+	PLUTO_KEEPER_CU_PRICE   = "PLUTO_KEEPER_CU_PRICE"
+)
+
+const (
+	INDEX_DECIMALS   = 8
+	UNIT_DECIMALS    = 6
+	PERCENT_DECIMALS = 3
+	LAMPORT_DECIMALS = 9
+	PERCENT_ONE      = 1e3
+	PERCENT_MAX      = 1e5
+)
+
+const (
+	WSOL_TOKEN_MINT         = "So11111111111111111111111111111111111111112"
+	HNST_EARN_VAULT_ADDRESS = "EfA1Mz4GRp7syM7QktfC8wsSotgM9JaKJck8JinEDo4G"
+	EVENT_AUTHORITY         = "__event_authority"
+	SUBMISSION_TEMPORAL     = "temporal"
+)
+
+const (
+	ENCODING_BASE58 = "base58"
+	ENCODING_BASE64 = "base64"
+)
+
+const (
+	INDEXER_PUBLISH_TYPE_EARN    = "earn"
+	INDEXER_PUBLISH_TYPE_INF     = "sanctum-inf"
+	INDEXER_PUBLISH_TYPE_JLP     = "jupiter-lp"
+	INDEXER_PUBLISH_TYPE_BBSOL   = "bbsol"
+	INDEXER_PUBLISH_TYPE_BSOL    = "bsol"
+	INDEXER_PUBLISH_TYPE_JUPSOL  = "jupsol"
+	INDEXER_PUBLISH_TYPE_JITOSOL = "jitosol"
+)
+
+const (
+	PowerPer1KHNST = 0.1
+	MaxPowerHNST   = 4
+)

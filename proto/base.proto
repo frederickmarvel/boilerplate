@@ -1,0 +1,47 @@
+syntax = "proto3";
+package proto;
+
+import "google/protobuf/any.proto";
+
+option go_package = "gitlab.com/dana-kripto-indonesia/nobi-golang-starter/proto";
+
+message ErrorData {
+  // @gotags json:"field"
+  string field = 1;
+  // @gotags json:"message"
+  string message = 2;
+}
+
+message GenericResponse {
+  // @gotags: json:"sid"
+  string sid = 1;
+  // @gotags: json:"status"
+  int64 status = 2;
+  // @gotags: json:"code"
+  string code = 3;
+  // @gotags: json:"message"
+  string message = 4;
+  // @gotags: json:"data"
+  google.protobuf.Any data = 5;
+  // @gotags: json:"errors"
+  google.protobuf.Any errors = 6;
+}
+
+message PaginatedData {
+  // @gotags: json:"page"
+  int64 page = 1;
+  // @gotags: json:"per_page"
+  int64 per_page = 2;
+  // @gotags: json:"total"
+  int64 total = 3;
+  // @gotags: json:"total_pages"
+  int64 total_pages = 4;
+  // @gotags: json:"from"
+  int64 from = 5;
+  // @gotags: json:"to"
+  int64 to = 6;
+  // @gotags: json:"data"
+  repeated google.protobuf.Any data = 7;
+  // @gotags: json:"errors"
+  google.protobuf.Any errors = 8;
+}
